@@ -5,6 +5,10 @@ window.departmentData = {
     source: 'media/front_offices/igv.jpeg',
     description: 'Welcoming international volunteers to Kandy, managing social projects on the ground, and creating life-changing impact across local communities.',
     character: 'media/illustrations/characters/cutouts/igv.webp',
+    leftArtwork: {
+      top: 'media/front_offices/igv/top.jpeg',
+      bottom: 'media/front_offices/igv/bottom.jpeg'
+    },
     lcvps: [
       { name: 'Imarah', position: 'LCVP iGV B2B', image: 'media/illustrations/lcvps/igv-imarah.webp' },
       { name: 'Dihan', position: 'LCVP iGV M & IR', image: 'media/illustrations/lcvps/igv-dihan.webp' },
@@ -26,6 +30,10 @@ window.departmentData = {
     source: 'media/front_offices/ogv.jpeg',
     description: 'Sending Sri Lankan youth to represent Kandy across the globe through impactful social projects. Bridging local curiosity with worldwide change.',
     character: 'media/illustrations/characters/cutouts/ogv.webp',
+    leftArtwork: {
+      top: 'media/front_offices/ogv/top.jpeg',
+      bottom: 'media/front_offices/ogv/bottom.jpeg'
+    },
     lcvps: [
       { name: 'Roneth', position: 'LCVP oGV B2B & B2C', image: 'media/illustrations/lcvps/ogv-roneth.webp' },
       { name: 'Nethmi', position: 'LCVP oGV PS', image: 'media/illustrations/lcvps/ogv-nethmi.webp' }
@@ -46,6 +54,10 @@ window.departmentData = {
     source: 'media/front_offices/igt.jpeg',
     description: 'Bringing international professionals and specialized talent to companies across Sri Lanka, driving enterprise growth and talent exchange.',
     character: 'media/illustrations/characters/cutouts/igt.webp',
+    leftArtwork: {
+      top: 'media/front_offices/igt/top.jpeg',
+      bottom: 'media/front_offices/igt/bottom.jpeg'
+    },
     lcvps: [
       { name: 'Hindujjah', position: 'LCVP iGT B2B & VD', image: 'media/illustrations/lcvps/igt-hindujjah.webp' },
       { name: 'Dilshini', position: 'LCVP iGT M & IR', image: 'media/illustrations/lcvps/igt-dilshini.webp' }
@@ -66,6 +78,10 @@ window.departmentData = {
     source: 'media/front_offices/ogt.jpeg',
     description: 'Deploying top local graduates and students to international internships and teaching roles across global markets. Representing Kandy on the international stage.',
     character: 'media/illustrations/characters/cutouts/ogt.webp',
+    leftArtwork: {
+      top: 'media/front_offices/ogt/top.jpeg',
+      bottom: 'media/front_offices/ogt/bottom.jpeg'
+    },
     lcvps: [
       { name: 'Tanya', position: 'LCVP oGT PS', image: 'media/illustrations/lcvps/ogt-tanya.webp' },
       { name: 'Dinuja', position: 'LCVP oGT B2B & B2C', image: 'media/illustrations/lcvps/ogt-dinuja.webp' }
@@ -86,6 +102,10 @@ window.departmentData = {
     source: 'media/back_offices/TM.jpeg',
     description: 'Commander of the Royal Guard. Empowering members through onboarding, learning & development, culture, and people analytics.',
     character: 'media/illustrations/characters/cutouts/tm.webp',
+    sideArtwork: {
+      character: 'media/back_offices/TM/left.jpeg'
+    },
+    profileArtwork: 'media/back_offices/TM/vp.jpeg',
     lcvps: [{ name: 'Kavishka', position: 'LCVP TM 27.28', image: 'media/illustrations/lcvps/tm-kavishka.webp' }],
     roles: [
       ['TM Manager', '01'], ['Data Management TL', '01'], ['Project Management TL', '01'],
@@ -103,6 +123,10 @@ window.departmentData = {
     source: 'media/back_offices/FnL.jpeg',
     description: 'Custodian of the Royal Treasury and Laws. Safeguarding Kandy’s financial sustainability, budgets, audits, and legal compliance.',
     character: 'media/illustrations/characters/cutouts/fnl.webp',
+    sideArtwork: {
+      character: 'media/back_offices/FnL/left.jpeg',
+    },
+    profileArtwork: 'media/back_offices/FnL/vp_fnl.jpeg',
     lcvps: [{ name: 'Apurwa', position: 'LCVP FnL 27.28', image: 'media/illustrations/lcvps/fnl-apurwa.webp' }],
     roles: [
       ['iCX Finances Manager', '01'], ['oGX Finances Manager', '01'],
@@ -120,6 +144,10 @@ window.departmentData = {
     source: 'media/back_offices/BD.jpeg',
     description: 'The commercial architect and partner of the Court. Securing corporate sponsorships, business alliances, and strategic partnerships that fuel our exchanges and grand events.',
     character: 'media/illustrations/characters/cutouts/bd.webp',
+    sideArtwork: {
+      character: 'media/back_offices/BD/top.jpeg',
+    },
+    profileArtwork: 'media/back_offices/BD/vp_bd.jpeg',
     lcvps: [{ name: 'Rusdi', position: 'LCVP Business Development 27.28', image: 'media/illustrations/lcvps/bd-rusdi.webp' }],
     roles: [
       ['Products & Events Partnership Manager', '01'], ['IGs Synergy Specialist', '01'],
@@ -137,6 +165,10 @@ window.departmentData = {
     source: 'media/back_offices/EM.jpeg',
     description: 'Expanding the Kingdom’s reach across universities and regions. Nurturing new initiative groups and driving strategic growth.',
     character: 'media/illustrations/characters/cutouts/em.webp',
+    sideArtwork: {
+      character: 'media/back_offices/EM/top.jpeg'
+    },
+    profileArtwork: 'media/back_offices/EM/vp.jpeg',
     lcvps: [{ name: 'Thaniya', position: 'LCVP EM 27.28', image: 'media/illustrations/lcvps/em-thaniya.webp' }],
     roles: [
       ['EM Manager', '01'], ['PR & BD Specialist', '01'], ['MKT Specialist', '01'],
@@ -154,6 +186,10 @@ window.departmentData = {
     source: 'media/back_offices/PR%26IM.jpeg',
     description: 'The Voice and Chronicle of the Kingdom. Crafting Kandy’s external presence, press relations, campus alliances, and the digital infrastructure that powers the LC.',
     character: 'media/illustrations/characters/cutouts/prim.webp',
+    sideArtwork: {
+      character: 'media/back_offices/PR/top.jpeg'
+    },
+    profileArtwork: 'media/back_offices/PR/vp.jpeg',
     lcvps: [{ name: 'Ryan', position: 'LCVP PR & IM 27.28', image: 'media/illustrations/lcvps/prim-ryan.webp' }],
     roles: [
       ['Brand & Content TL', '01'], ['Media Presenter', '01'],
@@ -171,6 +207,10 @@ window.departmentData = {
     source: 'media/back_offices/MKT.jpeg',
     description: 'The creative storyteller and broadcaster of the Court. Crafting high-impact brand campaigns, digital media, art direction, and video content seen across Kandy.',
     character: 'media/illustrations/characters/cutouts/mkt.webp',
+    sideArtwork: {
+      character: 'media/back_offices/MKT/top.jpeg'
+    },
+    profileArtwork: 'media/back_offices/MKT/vp.jpeg',
     lcvps: [{ name: 'Hansani', position: 'LCVP Marketing 27.28', image: 'media/illustrations/lcvps/mkt-hansani.webp' }],
     roles: [
       ['Production Manager', '01'], ['MKT Manager', '01'], ['Art Director', '01'],

@@ -24,6 +24,44 @@ html, body { min-width: 320px; min-height: 100%; margin: 0; }
   height: auto;
 }
 
+.landing-header {
+  position: absolute;
+  inset: 0 0 auto;
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  height: 8%;
+  padding-inline: 4.5%;
+  border-bottom: 2px solid #a77b39;
+  color: #f5edda;
+  background: #202126;
+  line-height: 1.1;
+}
+.landing-header::after {
+  content: "";
+  position: absolute;
+  top: 100%;
+  left: 0;
+  width: 100%;
+  height: 29%;
+  background: #42291f;
+}
+.landing-brand {
+  display: flex;
+  align-items: baseline;
+  gap: clamp(0.3rem, 0.9vw, 1rem);
+  white-space: nowrap;
+}
+.landing-brand-name {
+  font-size: clamp(0.58rem, 1.9vw, 2rem);
+  font-weight: 700;
+  letter-spacing: 0.025em;
+}
+.landing-brand-subtitle {
+  color: #e1b656;
+  font-size: clamp(0.4rem, 1.15vw, 1.2rem);
+}
+
 .department-link {
   position: absolute;
   z-index: 1;
