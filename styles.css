@@ -1,0 +1,75 @@
+:root {
+  color-scheme: dark;
+  background: #211a18;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+* { box-sizing: border-box; }
+
+html, body { min-width: 320px; min-height: 100%; margin: 0; }
+
+.landing-page { background: #211a18; }
+
+.palace-artwork {
+  position: relative;
+  width: 100%;
+  margin-inline: auto;
+  line-height: 0;
+  overflow: hidden;
+}
+
+.palace-image {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.department-link {
+  position: absolute;
+  z-index: 1;
+  display: block;
+  border-radius: 2.1%;
+  outline: 0 solid transparent;
+  transition: background-color 160ms ease, outline 160ms ease, box-shadow 160ms ease;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.department-link:hover,
+.department-link:focus-visible {
+  background: rgb(255 222 143 / 12%);
+  outline: 3px solid rgb(255 216 126 / 88%);
+  box-shadow: 0 0 22px rgb(255 194 78 / 48%);
+}
+
+.department-link:focus-visible { z-index: 2; }
+
+/* Percentages map to the 2688 × 1512 landing artwork. */
+.front { top: 25.25%; height: 32.45%; }
+.igv { left: 16.05%; width: 15.95%; }
+.ogv { left: 33.30%; width: 15.95%; }
+.igt { left: 50.65%; width: 15.95%; }
+.ogt { left: 67.95%; width: 15.95%; }
+
+.back { top: 65.45%; height: 27.90%; }
+.tm { left: 4.40%; width: 14.15%; }
+.fnl { left: 19.95%; width: 14.55%; }
+.bd { left: 35.40%; width: 14.35%; }
+.em { left: 50.65%; width: 14.30%; }
+.prim { left: 66.10%; width: 14.35%; }
+.mkt { left: 81.50%; width: 14.30%; }
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { scroll-behavior: auto !important; transition-duration: 0.01ms !important; }
+}

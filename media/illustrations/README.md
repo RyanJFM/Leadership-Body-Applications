@@ -1,0 +1,24 @@
+# Illustration asset audit and mapping
+
+The supplied media folders contain 11 JPEGs, each 2688 × 1512. The ten office JPEGs and the main page JPEG are full-page reference designs, not standalone character or portrait files. They embed characters and LCVP portraits within flattened artwork. No separate original LCVP portrait assets were supplied.
+
+The original JPEGs and original WebP crops remain unchanged. `characters/cutouts/*.webp` are transparent versions of the existing character crops: warm, pale background pixels connected to the crop edges were made transparent. The character art was not redrawn. LCVP portraits remain their original crops because their supplied design includes a portrait card/background.
+
+`palace-stage.webp` is a derived decorative layer from the TM reference. It retains the visible palace roof, side architecture, lanterns, bunting, and floor; the original header, parchment and content are removed from the central aperture. The baked-in return text is retouched from the beam so the live HTML link is the only one shown. The actual header, scroll, department text, positions and portraits remain live HTML/CSS.
+
+| Department | Full-page reference source | Character `<img>` | LCVP portrait `<img>` files | Reference directly suitable as character `<img>`? | LCVP portrait sources |
+| --- | --- | --- | --- | --- | --- |
+| iGV | `media/front_offices/igv.jpeg` | `media/illustrations/characters/cutouts/igv.webp` | `media/illustrations/lcvps/igv-imarah.webp` (Imarah); `media/illustrations/lcvps/igv-dihan.webp` (Dihan); `media/illustrations/lcvps/igv-isuru.webp` (Isuru) | No, full-page design | Embedded in `media/front_offices/igv.jpeg`; crops above |
+| oGV | `media/front_offices/ogv.jpeg` | `media/illustrations/characters/cutouts/ogv.webp` | `media/illustrations/lcvps/ogv-roneth.webp` (Roneth); `media/illustrations/lcvps/ogv-nethmi.webp` (Nethmi) | No, full-page design | Embedded in `media/front_offices/ogv.jpeg`; crops above |
+| iGT | `media/front_offices/igt.jpeg` | `media/illustrations/characters/cutouts/igt.webp` | `media/illustrations/lcvps/igt-hindujjah.webp` (Hindujjah); `media/illustrations/lcvps/igt-dilshini.webp` (Dilshini) | No, full-page design | Embedded in `media/front_offices/igt.jpeg`; crops above |
+| oGT | `media/front_offices/ogt.jpeg` | `media/illustrations/characters/cutouts/ogt.webp` | `media/illustrations/lcvps/ogt-tanya.webp` (Tanya); `media/illustrations/lcvps/ogt-dinuja.webp` (Dinuja) | No, full-page design | Embedded in `media/front_offices/ogt.jpeg`; crops above |
+| TM | `media/back_offices/TM.jpeg` | `media/illustrations/characters/cutouts/tm.webp` | `media/illustrations/lcvps/tm-kavishka.webp` (Kavishka) | No, full-page design | Embedded in `media/back_offices/TM.jpeg`; crop above |
+| FnL | `media/back_offices/FnL.jpeg` | `media/illustrations/characters/cutouts/fnl.webp` | `media/illustrations/lcvps/fnl-apurwa.webp` (Apurwa) | No, full-page design | Embedded in `media/back_offices/FnL.jpeg`; crop above |
+| BD | `media/back_offices/BD.jpeg` | `media/illustrations/characters/cutouts/bd.webp` | `media/illustrations/lcvps/bd-rusdi.webp` (Rusdi) | No, full-page design | Embedded in `media/back_offices/BD.jpeg`; crop above |
+| EM | `media/back_offices/EM.jpeg` | `media/illustrations/characters/cutouts/em.webp` | `media/illustrations/lcvps/em-thaniya.webp` (Thaniya) | No, full-page design | Embedded in `media/back_offices/EM.jpeg`; crop above |
+| PR & IM | `media/back_offices/PR&IM.jpeg` | `media/illustrations/characters/cutouts/prim.webp` | `media/illustrations/lcvps/prim-ryan.webp` (Ryan) | No, full-page design | Embedded in `media/back_offices/PR&IM.jpeg`; crop above |
+| MKT | `media/back_offices/MKT.jpeg` | `media/illustrations/characters/cutouts/mkt.webp` | `media/illustrations/lcvps/mkt-hansani.webp` (Hansani) | No, full-page design | Embedded in `media/back_offices/MKT.jpeg`; crop above |
+
+`media/main_page/main_page.jpeg` is the complete landing-page artwork, not a standalone department character or portrait. The TM and BD character artwork reaches the lower parchment edge in its source design, so those original illustrations do not include a separate, fully isolated lower-body asset. The TM crop retains a small portion of the background beside the clipboard because the clipboard is cut by the crop edge; removing it more aggressively would damage the supplied art. The transparent exports preserve those edge pixels rather than risk damaging the characters or their props.
+
+`media/illustrations/brand.webp` is a crop of the AIESEC in Kandy header from `media/main_page/main_page.jpeg`; it is used for the department-page header branding. The department-page header, parchment, scroll rods, and all content are rendered with HTML/CSS. The separate palace layer is only the surrounding environment and does not contain the page's department content.
